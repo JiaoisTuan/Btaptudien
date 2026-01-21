@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Từ điển </title>
+</head>
+<body>
+<h2>Translate English</h2>
+<label>English</label>
+<input type="text" id="english">
+<button onclick="Translateenglish()"> Translate</button>
+<div id="result"></div>
+<script>
+    function Translateenglish() {
+        let english = ["Happy", "Great", "wonderful life", "trying", "go on"]
+        let vietnames = ["Hạnh Phúc", "Tuyệt vời", "Cuộc sống tuyệt đẹp", "Cố gắng", "Tiếp tục"]
+        let translate = document.getElementById('english').value
+        for (let i = 0; i < english.length; i++) {
+            if (translate.toLowerCase() === english[i].toLowerCase()) {
+                document.getElementById('result').innerHTML = vietnames[i]
+                return;
+            }
+
+        }
+        document.getElementById('result').innerHTML = "Not a translate"
+
+    }
+</script>
+
+</body>
+</html>
